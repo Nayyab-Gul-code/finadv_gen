@@ -2,7 +2,7 @@
 ### LLM-Generated Constraint-Consistent Adversarial Financial Data
 
 ## 📌 About the Project
-FinAdv-Gen is a research-based project that uses Large Language Models (LLMs) to generate realistic and constraint-checked adversarial financial records. Its main purpose is to test the robustness of credit scoring and fraud detection models by making controlled changes to financial data and checking whether these changes can alter model predictions.
+FinAdv-Gen is a research-based project that uses Large Language Models  (LLMs) to generate realistic and constraint-checked adversarial financial records. Its main purpose is to test the robustness of credit scoring and fraud detection models by making controlled changes to financial data and checking whether these changes can alter model predictions.
 
 ## 🎯 Project Objectives
 - Generate adversarial financial records using LLMs.
